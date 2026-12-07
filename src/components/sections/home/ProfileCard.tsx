@@ -48,17 +48,17 @@ const InfoRow: React.FC<RowProps> = ({ icon, label, value, iconBg, iconColor, do
       {icon}
     </span>
     {/* Label */}
-    <span className="text-[9.5px] font-mono text-purple-400/60 uppercase tracking-[0.12em] w-[52px] flex-shrink-0">
+    <span className="text-[9.5px] font-mono text-purple-400/60 uppercase tracking-[0.12em] w-[44px] min-[400px]:w-[52px] flex-shrink-0">
       {label}
     </span>
     {/* Connector dots */}
-    <span className="flex-1 flex items-center gap-[3px] overflow-hidden mx-1">
+    <span className="hidden min-[380px]:flex flex-1 items-center gap-[3px] overflow-hidden mx-1">
       {Array.from({ length: 8 }).map((_, i) => (
         <span key={i} className={`w-[2px] h-[2px] rounded-full flex-shrink-0 ${dotColor} opacity-30`} />
       ))}
     </span>
     {/* Value */}
-    <span className="text-[11px] font-medium text-white/90 flex-shrink-0 text-right leading-tight max-w-[120px] truncate">
+    <span className="text-[10.5px] min-[400px]:text-[11px] font-medium text-white/90 ml-auto min-[380px]:ml-0 flex-shrink-0 text-right leading-tight max-w-[116px] min-[400px]:max-w-[120px] truncate">
       {value}
     </span>
   </motion.div>
@@ -177,7 +177,7 @@ export const ProfileCard: React.FC = () => {
           <div className="relative z-10 flex items-stretch">
 
             {/* ── LEFT: Photo column ────────────────────────────────── */}
-            <div className="relative flex flex-col items-center justify-center px-4 py-5 flex-shrink-0 w-[108px]">
+            <div className="relative flex flex-col items-center justify-center px-2.5 py-4 min-[400px]:px-4 min-[400px]:py-5 flex-shrink-0 w-[86px] min-[400px]:w-[108px]">
               {/* Left column subtle bg */}
               <div className="absolute inset-0 bg-gradient-to-b from-violet-900/20 via-purple-900/10 to-transparent" />
               <div className="absolute inset-y-0 right-0 w-px bg-gradient-to-b from-transparent via-violet-500/30 to-transparent" />
@@ -204,10 +204,10 @@ export const ProfileCard: React.FC = () => {
                 />
 
                 {/* Inner photo container */}
-                <div className="relative w-[72px] h-[72px] rounded-full overflow-hidden bg-[#0d0920] ring-[2.5px] ring-[#080713]">
+                <div className="relative w-[58px] h-[58px] min-[400px]:w-[72px] min-[400px]:h-[72px] rounded-full overflow-hidden bg-[#0d0920] ring-[2.5px] ring-[#080713]">
                   {/*
                     Full-body 2:3 image — face is in the top ~20%.
-                    Render the img at 2.8× the container width, centered horizontally,
+                    Render the img at 2.1× the container width, centered horizontally,
                     and shifted up so the face is visible in the circle.
                   */}
                   <img
@@ -216,6 +216,7 @@ export const ProfileCard: React.FC = () => {
                     className="absolute"
                     style={{
                       width: '210%',        /* 2.1× wider than circle  */
+                      maxWidth: 'none',
                       height: 'auto',       /* maintain aspect ratio   */
                       left: '50%',
                       top: '-4px',          /* shift up to show face   */
@@ -245,7 +246,7 @@ export const ProfileCard: React.FC = () => {
             </div>
 
             {/* ── RIGHT: Info column ────────────────────────────────── */}
-            <div className="flex-1 px-3.5 py-4 flex flex-col justify-between min-w-0">
+            <div className="flex-1 px-2.5 py-3.5 min-[400px]:px-3.5 min-[400px]:py-4 flex flex-col justify-between min-w-0">
 
               {/* Name + title block */}
               <div className="mb-2.5">
@@ -257,7 +258,7 @@ export const ProfileCard: React.FC = () => {
                   </span>
                 </div>
 
-                <h3 className="text-[15px] font-bold text-white tracking-tight leading-none">
+                <h3 className="text-[13.5px] min-[400px]:text-[15px] font-bold text-white tracking-tight leading-none truncate">
                   Abishek Adhikari
                 </h3>
                 <div className="flex items-center gap-2 mt-1">

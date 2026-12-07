@@ -61,7 +61,7 @@ export const Projects: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight"
+            className="text-2xl min-[380px]:text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight"
           >
             Selected{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-sky-300 to-purple-400">
@@ -103,7 +103,7 @@ export const Projects: React.FC = () => {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveFilter(filter)}
-                  className={`relative px-4 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors duration-200 cursor-pointer flex items-center gap-2 ${
+                  className={`relative px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors duration-200 cursor-pointer flex items-center gap-1.5 sm:gap-2 ${
                     isActive ? 'text-white' : 'text-neutral-400 hover:text-neutral-200'
                   }`}
                 >
@@ -165,9 +165,9 @@ export const Projects: React.FC = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="mt-16 text-center"
         >
-          <div className="inline-flex flex-col sm:flex-row items-center gap-4 p-5 sm:px-8 sm:py-4 rounded-2xl bg-neutral-900/60 border border-neutral-800/80 backdrop-blur-md shadow-lg">
-            <div className="flex items-center gap-3">
-              <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping" />
+          <div className="inline-flex flex-col sm:flex-row items-center gap-4 p-5 sm:px-8 sm:py-4 rounded-2xl bg-neutral-900/60 border border-neutral-800/80 backdrop-blur-md shadow-lg w-full sm:w-auto">
+            <div className="flex items-center gap-3 text-left sm:text-center">
+              <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping shrink-0" />
               <p className="text-xs sm:text-sm text-neutral-300">
                 Interested in viewing additional repositories, microservices, and experiments?
               </p>
@@ -176,7 +176,7 @@ export const Projects: React.FC = () => {
               href="https://github.com/abishek056"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-white bg-neutral-800 hover:bg-neutral-700 border border-neutral-700 hover:border-indigo-400/50 transition-all duration-200"
+              className="w-full sm:w-auto justify-center shrink-0 inline-flex items-center gap-2 px-4 py-2.5 sm:py-2 rounded-xl text-xs font-semibold text-white bg-neutral-800 hover:bg-neutral-700 border border-neutral-700 hover:border-indigo-400/50 transition-all duration-200"
             >
               <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
                 <path

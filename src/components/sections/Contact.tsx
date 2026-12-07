@@ -285,7 +285,7 @@ export const Contact: React.FC = () => {
   return (
     <section
       id="contact"
-      className="relative min-h-[calc(100vh-4.5rem)] pt-6 sm:pt-10 pb-8 sm:pb-12 border-t border-neutral-800/70 bg-[#07080e] overflow-hidden flex flex-col justify-center scroll-mt-16 sm:scroll-mt-20"
+      className="relative min-h-0 lg:min-h-[calc(100vh-4.5rem)] pt-6 sm:pt-10 pb-12 sm:pb-12 border-t border-neutral-800/70 bg-[#07080e] overflow-hidden flex flex-col justify-center scroll-mt-16 sm:scroll-mt-20"
     >
       {/* Spider-Web & Particle Canvas Background */}
       <SpiderWebCanvas />
@@ -346,7 +346,7 @@ export const Contact: React.FC = () => {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="lg:col-span-5"
           >
-            <div className="relative p-5 sm:p-6 rounded-2xl bg-[#0c0d18]/85 border border-purple-500/20 backdrop-blur-xl shadow-[0_0_30px_rgba(168,85,247,0.12)] h-full flex flex-col justify-between space-y-4 overflow-hidden group">
+            <div className="relative p-4 min-[400px]:p-5 sm:p-6 rounded-2xl bg-[#0c0d18]/85 border border-purple-500/20 backdrop-blur-xl shadow-[0_0_30px_rgba(168,85,247,0.12)] h-full flex flex-col justify-between space-y-4 overflow-hidden group">
               {/* Soft purple top highlight border */}
               <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-purple-500/50 to-transparent" />
 
@@ -441,7 +441,7 @@ export const Contact: React.FC = () => {
                   <span className="text-[10px] font-mono text-purple-400/80">Connect & Follow</span>
                 </div>
 
-                <div className="grid grid-cols-4 gap-2">
+                <div className="grid grid-cols-2 min-[360px]:grid-cols-4 gap-2">
                   {SOCIALS.map((social) => (
                     <motion.a
                       key={social.name}
@@ -470,21 +470,21 @@ export const Contact: React.FC = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="lg:col-span-7"
           >
-            <div className="relative p-5 sm:p-6 lg:p-7 rounded-2xl bg-[#0c0d18]/85 border border-purple-500/20 backdrop-blur-xl shadow-[0_0_30px_rgba(168,85,247,0.12)] h-full flex flex-col justify-between overflow-hidden">
+            <div className="relative p-4 min-[400px]:p-5 sm:p-6 lg:p-7 rounded-2xl bg-[#0c0d18]/85 border border-purple-500/20 backdrop-blur-xl shadow-[0_0_30px_rgba(168,85,247,0.12)] h-full flex flex-col justify-between overflow-hidden">
               {/* Soft purple top highlight border */}
               <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-purple-500/50 to-transparent" />
 
-              <div className="flex items-center justify-between border-b border-purple-500/15 pb-3 mb-3.5">
-                <div className="flex items-center gap-2">
-                  <div className="w-7 h-7 rounded-lg bg-purple-500/10 border border-purple-500/25 flex items-center justify-center">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-purple-500/15 pb-3 mb-3.5">
+                <div className="flex items-center gap-2 min-w-0">
+                  <div className="w-7 h-7 rounded-lg bg-purple-500/10 border border-purple-500/25 flex items-center justify-center shrink-0">
                     <MessageSquare className="w-3.5 h-3.5 text-purple-400" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <h4 className="text-sm font-bold text-white tracking-tight">Send a Message</h4>
                     <p className="text-[11px] text-neutral-400">I will get back to you promptly</p>
                   </div>
                 </div>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-purple-500/10 border border-purple-500/20 text-purple-300">
+                <span className="shrink-0 text-[10px] font-mono px-2 py-0.5 rounded bg-purple-500/10 border border-purple-500/20 text-purple-300">
                   Contact Form
                 </span>
               </div>
@@ -540,7 +540,7 @@ export const Contact: React.FC = () => {
                           value={values.name}
                           onChange={handleChange}
                           placeholder="Your full name"
-                          className="w-full px-3 py-2 rounded-xl bg-neutral-950/70 border border-neutral-800 text-xs sm:text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500/40 transition-colors"
+                          className="w-full px-3 py-2 rounded-xl bg-neutral-950/70 border border-neutral-800 text-base sm:text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500/40 transition-colors"
                         />
                       </div>
 
@@ -560,7 +560,7 @@ export const Contact: React.FC = () => {
                           value={values.email}
                           onChange={handleChange}
                           placeholder="your.email@example.com"
-                          className="w-full px-3 py-2 rounded-xl bg-neutral-950/70 border border-neutral-800 text-xs sm:text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500/40 transition-colors"
+                          className="w-full px-3 py-2 rounded-xl bg-neutral-950/70 border border-neutral-800 text-base sm:text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500/40 transition-colors"
                         />
                       </div>
                     </div>
@@ -601,7 +601,7 @@ export const Contact: React.FC = () => {
                         value={values.message}
                         onChange={handleChange}
                         placeholder="Tell me about your project, goals, or inquiries..."
-                        className="w-full px-3 py-2 rounded-xl bg-neutral-950/70 border border-neutral-800 text-xs sm:text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500/40 transition-colors resize-none"
+                        className="w-full px-3 py-2 rounded-xl bg-neutral-950/70 border border-neutral-800 text-base sm:text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500/40 transition-colors resize-none"
                       />
                     </div>
 

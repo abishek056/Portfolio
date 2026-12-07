@@ -148,16 +148,16 @@ export const ProjectCard3D: React.FC<ProjectCard3DProps> = ({ project, index }) 
           {/* macOS Chrome Header & Preview Container */}
           <div className="relative rounded-xl overflow-hidden border border-neutral-800/90 bg-neutral-950/90 shadow-md group/img flex flex-col">
             {/* macOS Chrome Bar */}
-            <div className="relative z-10 flex items-center justify-between px-3 py-2 bg-neutral-950/95 border-b border-neutral-800/80 backdrop-blur-md shrink-0">
-              <div className="flex items-center gap-1.5">
+            <div className="relative z-10 flex items-center justify-between gap-2 px-3 py-2 bg-neutral-950/95 border-b border-neutral-800/80 backdrop-blur-md shrink-0">
+              <div className="flex items-center gap-1.5 shrink-0">
                 <span className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
                 <span className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
               </div>
               
-              <div className="flex items-center gap-1 text-[11px] font-mono text-neutral-400">
-                <Terminal className="w-3 h-3 text-neutral-400" />
-                <span className="truncate max-w-[150px] sm:max-w-[180px]">{domainText}</span>
+              <div className="flex items-center justify-center gap-1 text-[11px] font-mono text-neutral-400 min-w-0 flex-1">
+                <Terminal className="w-3 h-3 text-neutral-400 shrink-0" />
+                <span className="truncate">{domainText}</span>
               </div>
 
               {project.liveUrl ? (
@@ -165,14 +165,14 @@ export const ProjectCard3D: React.FC<ProjectCard3DProps> = ({ project, index }) 
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-1 text-[10px] font-semibold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/25 hover:bg-emerald-500/20 transition-colors"
+                  className="shrink-0 flex items-center gap-1 text-[10px] font-semibold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/25 hover:bg-emerald-500/20 transition-colors"
                   title="Open live deployment"
                 >
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                   <span>LIVE</span>
                 </a>
               ) : (
-                <span className="flex items-center gap-1 text-[10px] font-mono text-neutral-400 bg-neutral-900 px-2 py-0.5 rounded-full border border-neutral-800">
+                <span className="shrink-0 flex items-center gap-1 text-[10px] font-mono text-neutral-400 bg-neutral-900 px-2 py-0.5 rounded-full border border-neutral-800">
                   <span>SOURCE</span>
                 </span>
               )}
@@ -272,14 +272,14 @@ export const ProjectCard3D: React.FC<ProjectCard3DProps> = ({ project, index }) 
           </div>
 
           {/* Action Buttons */}
-          <div className="flex items-center gap-2 pt-1">
+          <div className="flex flex-wrap min-[360px]:flex-nowrap items-center gap-2 pt-1">
             {project.liveUrl ? (
               <>
                 <a
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-purple-500 shadow-[0_0_15px_rgba(99,102,241,0.25)] hover:shadow-[0_0_22px_rgba(99,102,241,0.45)] transition-all duration-300 group/btn"
+                  className="flex-1 min-h-[40px] inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-purple-500 shadow-[0_0_15px_rgba(99,102,241,0.25)] hover:shadow-[0_0_22px_rgba(99,102,241,0.45)] transition-all duration-300 group/btn whitespace-nowrap"
                 >
                   <span>Live Demo</span>
                   <ArrowUpRight className="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
@@ -289,7 +289,7 @@ export const ProjectCard3D: React.FC<ProjectCard3DProps> = ({ project, index }) 
                   href={project.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-medium text-neutral-300 hover:text-white bg-neutral-950/90 hover:bg-neutral-800 border border-neutral-800 hover:border-neutral-700 transition-all duration-300"
+                  className="flex-1 min-h-[40px] inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-medium text-neutral-300 hover:text-white bg-neutral-950/90 hover:bg-neutral-800 border border-neutral-800 hover:border-neutral-700 transition-all duration-300 whitespace-nowrap"
                 >
                   <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
                     <path
