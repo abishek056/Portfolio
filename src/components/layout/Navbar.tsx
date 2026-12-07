@@ -89,19 +89,15 @@ export const Navbar: React.FC = () => {
             <motion.div
               animate={{ rotateX: logoTilt.x, rotateY: logoTilt.y }}
               transition={{ type: 'spring', stiffness: 300, damping: 20 }}
-              className="relative"
+              className="relative flex items-center"
             >
               <img
                 src={logoImg}
-                alt="Logo"
-                className="w-9 h-9 object-contain rounded-lg border border-neutral-800 group-hover:border-indigo-500/60 transition-colors duration-300 shadow-[0_0_12px_rgba(99,102,241,0.2)] group-hover:shadow-[0_0_20px_rgba(99,102,241,0.4)]"
+                alt={PERSONAL_INFO.name}
+                className="h-12 sm:h-[52px] w-auto object-contain filter drop-shadow-[0_0_10px_rgba(99,102,241,0.35)] group-hover:drop-shadow-[0_0_16px_rgba(56,189,248,0.55)] transition-all duration-300"
               />
-              {/* Subtle glow dot */}
-              <span className="absolute -bottom-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-500 border-2 border-neutral-950 shadow-[0_0_6px_#10b981]" />
             </motion.div>
-            <span className="font-bold text-lg text-white tracking-tight group-hover:text-indigo-300 transition-colors duration-300">
-              {PERSONAL_INFO.name}
-            </span>
+            <span className="sr-only">{PERSONAL_INFO.name}</span>
           </motion.a>
 
           {/* Desktop Nav */}

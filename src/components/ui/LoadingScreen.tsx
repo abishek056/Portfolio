@@ -64,40 +64,27 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
 
           {/* Center Content Box */}
           <div className="relative z-10 flex flex-col items-center max-w-xs w-full px-6 space-y-6">
-            {/* Pulsing Logo Container */}
-            <div className="relative">
-              <motion.div
-                animate={{
-                  scale: [1, 1.06, 1],
-                  boxShadow: [
-                    '0 0 20px rgba(99,102,241,0.25)',
-                    '0 0 35px rgba(99,102,241,0.5)',
-                    '0 0 20px rgba(99,102,241,0.25)',
-                  ],
-                }}
-                transition={{
-                  repeat: Infinity,
-                  duration: 2.2,
-                  ease: 'easeInOut',
-                }}
-                className="w-16 h-16 rounded-2xl bg-neutral-900/90 border border-indigo-500/40 p-2.5 flex items-center justify-center backdrop-blur-md"
-              >
-                <img
-                  src={logoImg}
-                  alt="Loading Logo"
-                  className="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(99,102,241,0.6)]"
-                />
-              </motion.div>
+            {/* Pulsing Full Brand Logo Lockup (AA + Abishek Adhikari) */}
+            <motion.div
+              animate={{
+                scale: [1, 1.03, 1],
+              }}
+              transition={{
+                repeat: Infinity,
+                duration: 2.4,
+                ease: 'easeInOut',
+              }}
+              className="relative flex flex-col items-center"
+            >
+              <img
+                src={logoImg}
+                alt={PERSONAL_INFO.name}
+                className="w-56 sm:w-64 h-auto object-contain filter drop-shadow-[0_0_18px_rgba(99,102,241,0.45)]"
+              />
+            </motion.div>
 
-              {/* Orbital spinning cyber ring */}
-              <div className="absolute -inset-2 rounded-full border border-indigo-500/20 border-t-indigo-400 animate-spin" />
-            </div>
-
-            {/* Brand Title */}
-            <div className="text-center space-y-1">
-              <h3 className="text-base sm:text-lg font-bold text-white tracking-wider uppercase font-mono">
-                {PERSONAL_INFO.name}
-              </h3>
+            {/* Brand Subtitle */}
+            <div className="text-center">
               <p className="text-[11px] font-mono text-neutral-400 tracking-widest uppercase">
                 Interactive Portfolio
               </p>

@@ -58,11 +58,12 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
           {/* Brand */}
           <div className="flex flex-col gap-4">
-            <div className="flex items-center gap-3">
-              <img src={logoImg} alt="Logo" className="w-8 h-8 object-contain rounded-lg border border-neutral-800" />
-              <span className="font-bold text-white text-lg tracking-tight">
-                {PERSONAL_INFO.name}
-              </span>
+            <div className="flex items-center">
+              <img
+                src={logoImg}
+                alt={PERSONAL_INFO.name}
+                className="h-14 w-auto object-contain filter drop-shadow-[0_0_10px_rgba(99,102,241,0.3)]"
+              />
             </div>
             <p className="text-sm text-neutral-500 leading-relaxed max-w-xs">
               {PERSONAL_INFO.shortBio}

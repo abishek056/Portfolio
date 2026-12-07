@@ -70,14 +70,16 @@ Portfolio/
 │   ├── cv.html                  # Interactive single-page CV web source
 │   ├── cv.pdf                   # Official single-page vector CV PDF
 │   ├── cv_profile.jpg           # Exact profile photo used in CV
-│   └── favicon.svg              # Website favicon
+│   ├── favicon.svg              # Vector AA brand favicon
+│   ├── favicon.png              # PNG AA brand favicon
+│   └── logo.png                 # Full AA + Abishek Adhikari social brand lockup
 ├── src/
 │   ├── assets/
 │   │   └── image/
 │   │       ├── about/           # Profile photo and personal signature
 │   │       ├── home/            # Hero & contact card image
 │   │       ├── projects/        # Thumbnails for featured projects
-│   │       └── logo.png         # Brand logo icon
+│   │       └── logo.png         # Full AA + Abishek Adhikari brand lockup
 │   ├── components/
 │   │   ├── 3d/                  # WebGL 3D scenes (HeroScene, CanvasPlaceholder)
 │   │   ├── layout/              # Navbar, Footer
