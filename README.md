@@ -70,8 +70,9 @@ Portfolio/
 │   ├── cv.html                  # Interactive single-page CV web source
 │   ├── cv.pdf                   # Official single-page vector CV PDF
 │   ├── cv_profile.jpg           # Exact profile photo used in CV
-│   ├── favicon.svg              # Vector AA brand favicon
+│   ├── favicon.ico              # Multi-resolution AA brand icon
 │   ├── favicon.png              # PNG AA brand favicon
+│   ├── favicon.svg              # Vector AA brand favicon
 │   └── logo.png                 # Full AA + Abishek Adhikari social brand lockup
 ├── src/
 │   ├── assets/
@@ -81,24 +82,19 @@ Portfolio/
 │   │       ├── projects/        # Thumbnails for featured projects
 │   │       └── logo.png         # Full AA + Abishek Adhikari brand lockup
 │   ├── components/
-│   │   ├── 3d/                  # WebGL 3D scenes (HeroScene, CanvasPlaceholder)
+│   │   ├── 3d/                  # WebGL 3D hero scene (HeroScene)
 │   │   ├── layout/              # Navbar, Footer
 │   │   ├── sections/            # Major page sections
-│   │   │   ├── about/           # About section 3D accents
 │   │   │   ├── home/            # ProfileCard component
 │   │   │   ├── projects/        # 3D project cards and background effects
-│   │   │   ├── skills/          # Interactive skill cards and 3D scenes
 │   │   │   ├── Home.tsx         # Hero section
 │   │   │   ├── About.tsx        # Overview & credentials
 │   │   │   ├── Projects.tsx     # Filterable project catalog
 │   │   │   ├── Skills.tsx       # Tech stack proficiencies
 │   │   │   └── Contact.tsx      # Contact form & social connections
-│   │   └── ui/                  # Reusable UI primitives (Button, Card, LoadingScreen, SpiderWeb)
+│   │   └── ui/                  # LoadingScreen & SpiderWebBackground
 │   ├── data/
-│   │   ├── portfolio.ts         # Central content repository (info, projects, skills, navigation)
-│   │   └── portfolioData.ts     # Data re-exports
-│   ├── hooks/
-│   │   └── useActiveSection.ts  # Intersection Observer section tracker
+│   │   └── portfolio.ts         # Central content repository (info, projects, skills, navigation)
 │   ├── App.tsx                  # Root layout & section reveal animations
 │   ├── main.tsx                 # Application entry point
 │   └── index.css                # Global styles, fonts, and Tailwind directives
