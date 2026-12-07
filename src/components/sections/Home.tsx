@@ -42,7 +42,7 @@ export const Home: React.FC = () => {
   return (
     <section
       id="hero"
-      className="relative min-h-screen min-h-[100dvh] w-full flex items-center justify-center overflow-hidden bg-transparent pt-24 pb-16 lg:py-0"
+      className="relative min-h-screen min-h-[100dvh] w-full flex items-center justify-center overflow-hidden bg-transparent pt-20 pb-12 sm:pt-24 sm:pb-16 lg:py-0"
     >
       <span id="home" className="absolute -top-24" aria-hidden="true" />
 
@@ -61,8 +61,8 @@ export const Home: React.FC = () => {
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#312e810a_1px,transparent_1px),linear-gradient(to_bottom,#312e810a_1px,transparent_1px)] bg-[size:3.5rem_3.5rem] [mask-image:radial-gradient(ellipse_75%_65%_at_50%_50%,#000_50%,transparent_95%)] opacity-70" />
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10 py-8 lg:py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10 py-6 sm:py-8 lg:py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
           {/* Left Column: Clean & Modern Bio / Intro */}
           <motion.div
             variants={containerVariants}
@@ -90,7 +90,7 @@ export const Home: React.FC = () => {
                 <span>Hello, I'm</span>
               </div>
 
-              <h1 className="text-4xl sm:text-6xl lg:text-6xl xl:text-7xl font-extrabold text-white tracking-tight leading-[1.08]">
+              <h1 className="text-[clamp(2rem,9vw,2.5rem)] sm:text-6xl lg:text-6xl xl:text-7xl font-extrabold text-white tracking-tight leading-[1.08]">
                 {PERSONAL_INFO.name}
               </h1>
 

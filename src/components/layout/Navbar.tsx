@@ -94,7 +94,7 @@ export const Navbar: React.FC = () => {
               <img
                 src={logoImg}
                 alt={PERSONAL_INFO.name}
-                className="h-12 sm:h-[52px] w-auto object-contain filter drop-shadow-[0_0_10px_rgba(99,102,241,0.35)] group-hover:drop-shadow-[0_0_16px_rgba(56,189,248,0.55)] transition-all duration-300"
+                className="h-11 sm:h-[52px] w-auto object-contain filter drop-shadow-[0_0_10px_rgba(99,102,241,0.35)] group-hover:drop-shadow-[0_0_16px_rgba(56,189,248,0.55)] transition-all duration-300"
               />
             </motion.div>
             <span className="sr-only">{PERSONAL_INFO.name}</span>
@@ -164,7 +164,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -16, scale: 0.98 }}
             transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed top-16 left-0 right-0 z-40 md:hidden backdrop-blur-xl bg-neutral-950/95 border-b border-neutral-800 shadow-2xl px-4 py-4"
+            className="fixed top-16 left-0 right-0 z-40 md:hidden backdrop-blur-xl bg-neutral-950/95 border-b border-neutral-800 shadow-2xl px-4 py-4 max-h-[calc(100dvh-4rem)] overflow-y-auto"
           >
             <nav className="flex flex-col gap-1">
               {NAV_LINKS.map((link, i) => {

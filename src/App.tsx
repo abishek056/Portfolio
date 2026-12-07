@@ -32,7 +32,7 @@ const SectionReveal: React.FC<{ children: React.ReactNode; delay?: number }> = (
 
 export const App: React.FC = () => {
   return (
-    <div className="relative min-h-screen bg-[#07080e] text-neutral-100 flex flex-col selection:bg-indigo-500/40 selection:text-white">
+    <div className="relative min-h-screen bg-[#07080e] text-neutral-100 flex flex-col overflow-x-clip selection:bg-indigo-500/40 selection:text-white">
       {/* Global Unified Spider-Web Constellation Background */}
       <SpiderWebBackground />
 

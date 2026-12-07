@@ -220,7 +220,7 @@ const NeonCard: React.FC<NeonCardProps> = ({ skill, index }) => {
           transition: 'background 0.3s ease, border-color 0.3s ease',
         }}
         whileHover={{ y: -5, scale: 1.03 }}
-        className="relative flex items-center gap-4 px-4 py-4 rounded-xl
+        className="relative flex items-center gap-3 sm:gap-4 px-3.5 py-3.5 sm:px-4 sm:py-4 rounded-xl
           cursor-default overflow-hidden backdrop-blur-xl select-none"
       >
         {/* Top neon seam */}
@@ -310,7 +310,7 @@ const NeonCard: React.FC<NeonCardProps> = ({ skill, index }) => {
             />
           </div>
           <span
-            className="text-[10px] font-mono px-2 py-0.5 rounded-full w-fit"
+            className="text-[10px] font-mono px-2 py-0.5 rounded-full w-fit max-w-full truncate"
             style={{
               color: skill.color,
               background: `rgba(${skill.glow},0.1)`,
@@ -401,8 +401,8 @@ const Marquee: React.FC = () => {
   const doubled = [...TICKER, ...TICKER]
   return (
     <div className="relative mt-8 overflow-hidden" aria-hidden="true">
-      <div className="absolute inset-y-0 left-0 w-24 z-10 pointer-events-none bg-gradient-to-r from-[#07080e] to-transparent" />
-      <div className="absolute inset-y-0 right-0 w-24 z-10 pointer-events-none bg-gradient-to-l from-[#07080e] to-transparent" />
+      <div className="absolute inset-y-0 left-0 w-10 sm:w-24 z-10 pointer-events-none bg-gradient-to-r from-[#07080e] to-transparent" />
+      <div className="absolute inset-y-0 right-0 w-10 sm:w-24 z-10 pointer-events-none bg-gradient-to-l from-[#07080e] to-transparent" />
       <motion.div
         className="flex gap-3 w-max py-1"
         animate={{ x: ['0%', '-50%'] }}
@@ -510,7 +510,7 @@ export const Skills: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.65, delay: 0.1 }}
-            className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight"
+            className="text-2xl min-[380px]:text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight"
           >
             <span className="text-white">Skills &amp; </span>
             <span
@@ -546,10 +546,10 @@ export const Skills: React.FC = () => {
                 <CategoryHeader catKey={catKey} index={catIdx} />
 
                 <div
-                  className={`grid gap-4 ${
+                  className={`grid gap-3.5 sm:gap-4 ${
                     catKey === 'frontend'
-                      ? 'grid-cols-2 sm:grid-cols-4'
-                      : 'grid-cols-1 sm:grid-cols-3'
+                      ? 'grid-cols-1 min-[460px]:grid-cols-2 lg:grid-cols-4'
+                      : 'grid-cols-1 sm:grid-cols-2 md:grid-cols-3'
                   }`}
                 >
                   {skills.map((skill, i) => (

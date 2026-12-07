@@ -116,28 +116,28 @@ export const HeroScene: React.FC = () => {
           {/* Delicate 3D Wireframe Crystals Floating in Perimeter */}
           {/* Top-Left: Icosahedron (Indigo) */}
           <FloatingCrystal
-            position={[-5.0, 2.2, -1.5]}
+            position={isMobile ? [-1.5, 2.3, -2.0] : [-5.0, 2.2, -1.5]}
             geometry="icosahedron"
             color="#818cf8"
-            size={0.7}
+            size={isMobile ? 0.45 : 0.7}
             speed={0.8}
           />
 
           {/* Top-Right: Dodecahedron (Cyan) */}
           <FloatingCrystal
-            position={[5.2, 2.3, -1.8]}
+            position={isMobile ? [1.6, 2.4, -2.2] : [5.2, 2.3, -1.8]}
             geometry="dodecahedron"
             color="#38bdf8"
-            size={0.65}
+            size={isMobile ? 0.42 : 0.65}
             speed={0.75}
           />
 
           {/* Bottom-Right: Octahedron (Purple) */}
           <FloatingCrystal
-            position={[5.0, -2.0, -1.0]}
+            position={isMobile ? [1.5, -2.2, -1.6] : [5.0, -2.0, -1.0]}
             geometry="octahedron"
             color="#c084fc"
-            size={0.6}
+            size={isMobile ? 0.4 : 0.6}
             speed={0.9}
           />
 

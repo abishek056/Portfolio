@@ -102,7 +102,7 @@ export const About: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.08 }}
-              className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-[1.15]"
+              className="text-2xl min-[380px]:text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-[1.15]"
             >
               Building Digital Solutions That{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-sky-300 to-purple-400">
@@ -203,7 +203,7 @@ export const About: React.FC = () => {
               <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-indigo-600/20 via-purple-600/15 to-cyan-500/10 blur-2xl opacity-50 group-hover:opacity-75 transition-opacity pointer-events-none" />
 
               {/* Main Card Container */}
-              <div className="relative rounded-2xl bg-neutral-900/90 backdrop-blur-xl border border-neutral-800/80 p-6 sm:p-7 space-y-6 overflow-hidden">
+              <div className="relative rounded-2xl bg-neutral-900/90 backdrop-blur-xl border border-neutral-800/80 p-4 min-[400px]:p-6 sm:p-7 space-y-5 sm:space-y-6 overflow-hidden">
                 {/* Decorative Top Accent Line */}
                 <div className="absolute top-0 left-8 right-8 h-[1px] bg-gradient-to-r from-transparent via-indigo-400/60 to-transparent pointer-events-none" />
 
@@ -218,11 +218,11 @@ export const About: React.FC = () => {
                     <span className="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-emerald-400 border-2 border-neutral-900 animate-pulse" />
                   </div>
 
-                  <div>
+                  <div className="min-w-0">
                     <span className="text-[10px] font-mono uppercase tracking-wider text-indigo-400 font-semibold block">
                       Developer Profile
                     </span>
-                    <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight">
+                    <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight truncate">
                       Abishek Adhikari
                     </h3>
                     <p className="text-xs font-mono text-neutral-400">Full-Stack Engineer</p>
@@ -232,9 +232,9 @@ export const About: React.FC = () => {
                 {/* Info Fields */}
                 <div className="space-y-3.5">
                   {/* Name Field */}
-                  <div className="p-3 rounded-xl bg-neutral-950/60 border border-neutral-800/70 flex items-center justify-between">
+                  <div className="p-3 rounded-xl bg-neutral-950/60 border border-neutral-800/70 flex flex-wrap items-center justify-between gap-2">
                     <span className="text-xs font-mono text-neutral-400 uppercase tracking-wider">Name</span>
-                    <span className="text-sm font-semibold text-white">Abishek Adhikari</span>
+                    <span className="text-xs sm:text-sm font-semibold text-white text-right">Abishek Adhikari</span>
                   </div>
 
                   {/* Email Field (Clean without copy button) */}
@@ -253,21 +253,21 @@ export const About: React.FC = () => {
                   </div>
 
                   {/* Location Field */}
-                  <div className="p-3 rounded-xl bg-neutral-950/60 border border-neutral-800/70 flex items-center justify-between">
+                  <div className="p-3 rounded-xl bg-neutral-950/60 border border-neutral-800/70 flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-2">
                       <MapPin className="w-3.5 h-3.5 text-indigo-400" />
                       <span className="text-xs font-mono text-neutral-400 uppercase tracking-wider">Location</span>
                     </div>
-                    <span className="text-sm font-semibold text-white">Kathmandu, Nepal</span>
+                    <span className="text-xs sm:text-sm font-semibold text-white text-right">Kathmandu, Nepal</span>
                   </div>
 
                   {/* Availability Field */}
-                  <div className="p-3 rounded-xl bg-emerald-500/5 border border-emerald-500/25 flex items-center justify-between">
+                  <div className="p-3 rounded-xl bg-emerald-500/5 border border-emerald-500/25 flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-2">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
+                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
                       <span className="text-xs font-mono text-emerald-300 uppercase tracking-wider">Availability</span>
                     </div>
-                    <span className="text-xs sm:text-sm font-semibold text-emerald-300">
+                    <span className="text-xs sm:text-sm font-semibold text-emerald-300 text-right">
                       Available for Opportunities
                     </span>
                   </div>

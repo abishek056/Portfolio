@@ -54,7 +54,7 @@ export const Footer: React.FC = () => {
       {/* Background ambient */}
       <div className="absolute -bottom-24 left-1/2 -translate-x-1/2 w-[500px] h-40 rounded-full bg-indigo-600/5 blur-[80px] pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
           {/* Brand */}
           <div className="flex flex-col gap-4">
@@ -117,7 +117,7 @@ export const Footer: React.FC = () => {
 
         {/* Divider */}
         <div className="border-t border-neutral-800/60 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-neutral-600 flex items-center gap-1.5">
+          <p className="text-xs text-neutral-600 flex flex-wrap items-center justify-center sm:justify-start text-center sm:text-left gap-1.5">
             © {new Date().getFullYear()} {PERSONAL_INFO.name}. Crafted with
             <Heart className="w-3 h-3 text-indigo-400 inline-block" />
             using React 19, Vite &amp; Framer Motion.
